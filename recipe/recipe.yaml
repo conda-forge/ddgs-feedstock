@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "9.16.0"
+  version: "9.16.3"
 
 package:
   name: ddgs
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/d/ddgs/ddgs-${{ version }}.tar.gz
-  sha256: 161ca8e78ea08d40cd3f83fb12279b49322ffb342d981368bfa39bed9847d874
+  sha256: 45d4c8704c6e9f138de359243f22845fb1c146c5a23f6e5701e3a9fd98457c1e
 
 build:
   number: 0
